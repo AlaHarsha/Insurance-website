@@ -1,0 +1,2100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LIC Insurance Plans - Ramesh Bestha</title>
+
+<style>
+
+/* =====================================================
+   BASIC
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef7fb;
+    color: #222;
+}
+
+
+/* =====================================================
+   HEADER
+   LOGO LEFT - CONTENT CENTER - PHOTO RIGHT
+===================================================== */
+
+.main-header {
+
+    background: linear-gradient(
+        135deg,
+        #003366,
+        #005b96
+    );
+
+    color: white;
+
+    min-height: 190px;
+
+    display: grid;
+
+    grid-template-columns: 220px 1fr 220px;
+
+    align-items: center;
+
+    padding: 20px 40px;
+
+    text-align: center;
+}
+
+
+/* LEFT LOGO */
+
+.header-left {
+
+    display: flex;
+
+    justify-content: flex-start;
+
+    align-items: center;
+}
+
+.lic-logo {
+
+    width: 145px;
+
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* CENTER */
+
+.header-center {
+
+    text-align: center;
+}
+
+.header-center h1 {
+
+    margin: 0;
+
+    font-size: 32px;
+
+    font-weight: bold;
+}
+
+.header-center h2 {
+
+    margin: 10px 0 5px;
+
+    font-size: 19px;
+
+    font-weight: normal;
+}
+
+.header-center h3 {
+
+    margin: 0;
+
+    font-size: 22px;
+
+    color: #ffcc00;
+}
+
+
+/* RIGHT PHOTO */
+
+.header-right {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+}
+
+.agent-photo {
+
+    width: 135px;
+
+    height: 135px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 4px solid white;
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+nav {
+
+    background: #002244;
+
+    text-align: center;
+
+    padding: 12px;
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 0 13px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+}
+
+nav a:hover {
+
+    color: #ffcc00;
+}
+
+
+/* =====================================================
+   LANGUAGE BUTTONS
+===================================================== */
+
+.language-bar {
+
+    text-align: center;
+
+    padding: 12px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #ddd;
+}
+
+.language-bar button {
+
+    background: #003366;
+
+    color: white;
+
+    border: none;
+
+    padding: 8px 18px;
+
+    margin: 4px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+.language-bar button:hover {
+
+    background: #ffcc00;
+
+    color: #003366;
+}
+
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+main {
+
+    padding: 25px 15px 45px;
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.intro {
+
+    text-align: center;
+
+    max-width: 1000px;
+
+    margin: 0 auto 25px;
+}
+
+.intro h2 {
+
+    color: #003366;
+
+    margin: 0 0 8px;
+}
+
+.intro p {
+
+    margin: 0;
+
+    color: #555;
+}
+
+
+/* =====================================================
+   FIVE MAIN TILES
+===================================================== */
+
+.plan-categories {
+
+    max-width: 1400px;
+
+    margin: 10px auto 30px;
+
+    display: flex;
+
+    flex-direction: row;
+
+    gap: 15px;
+
+    padding: 0 10px;
+}
+
+
+.plan-tile {
+
+    flex: 1;
+
+    min-width: 0;
+
+    background: white;
+
+    border-radius: 15px;
+
+    padding: 22px 8px;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    border: 2px solid transparent;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,0.12);
+
+    transition: 0.3s;
+}
+
+
+.plan-tile:hover {
+
+    transform: translateY(-5px);
+
+    border-color: #ffcc00;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,0.18);
+}
+
+
+.plan-tile.active {
+
+    border-color: #003366;
+
+    background: #f4fbff;
+}
+
+
+.tile-icon {
+
+    font-size: 38px;
+
+    margin-bottom: 8px;
+}
+
+
+.plan-tile h3 {
+
+    color: #003366;
+
+    margin: 8px 0;
+
+    font-size: 15px;
+
+    line-height: 1.3;
+}
+
+
+.plan-tile p {
+
+    color: #666;
+
+    margin: 0;
+
+    font-weight: bold;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   PLAN SECTIONS
+===================================================== */
+
+.plan-list {
+
+    display: none;
+
+    max-width: 1400px;
+
+    margin: 0 auto 25px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 3px 12px rgba(0,0,0,0.10);
+
+    overflow: hidden;
+}
+
+
+.plan-list.active {
+
+    display: block;
+}
+
+
+/* PLAN TITLE */
+
+.plan-title {
+
+    background: #ffcc00;
+
+    color: #003366;
+
+    padding: 15px 20px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.table-wrap {
+
+    overflow-x: auto;
+
+    padding: 15px;
+}
+
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 780px;
+}
+
+
+th,
+td {
+
+    border: 1px solid #aebdbd;
+
+    padding: 10px 12px;
+
+    text-align: left;
+
+    font-size: 14px;
+}
+
+
+th {
+
+    background: #f7f7f7;
+
+    color: #003366;
+
+    font-weight: bold;
+}
+
+
+tbody tr:nth-child(odd) {
+
+    background: #eef8fe;
+}
+
+
+tbody tr:nth-child(even) {
+
+    background: white;
+}
+
+
+tbody tr:hover {
+
+    background: #fff6cc;
+}
+
+
+th:first-child,
+td:first-child {
+
+    width: 80px;
+
+    text-align: center;
+}
+
+
+th:nth-child(3),
+td:nth-child(3) {
+
+    width: 130px;
+}
+
+
+th:nth-child(4),
+td:nth-child(4) {
+
+    width: 180px;
+}
+
+
+/* =====================================================
+   CLOSE BUTTON
+===================================================== */
+
+.close-btn {
+
+    display: block;
+
+    width: 150px;
+
+    margin: 0 auto 20px;
+
+    padding: 10px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #003366;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+
+.close-btn:hover {
+
+    background: #cc0000;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+
+    background: #003366;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   DESKTOP - KEEP 5 TILES IN ONE ROW
+===================================================== */
+
+@media (min-width: 901px) {
+
+    .plan-categories {
+
+        flex-wrap: nowrap;
+    }
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .main-header {
+
+        grid-template-columns: 150px 1fr 150px;
+
+        padding: 18px 20px;
+    }
+
+    .lic-logo {
+
+        width: 110px;
+    }
+
+    .agent-photo {
+
+        width: 105px;
+
+        height: 105px;
+    }
+
+    .header-center h1 {
+
+        font-size: 25px;
+    }
+
+    .header-center h2 {
+
+        font-size: 16px;
+    }
+
+    .header-center h3 {
+
+        font-size: 19px;
+    }
+
+    .plan-tile {
+
+        padding: 18px 5px;
+    }
+
+    .tile-icon {
+
+        font-size: 30px;
+    }
+
+    .plan-tile h3 {
+
+        font-size: 13px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+    .main-header {
+
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+        padding: 20px 10px;
+    }
+
+
+    .header-left {
+
+        justify-content: center;
+
+        order: 1;
+    }
+
+
+    .header-center {
+
+        order: 2;
+    }
+
+
+    .header-right {
+
+        justify-content: center;
+
+        order: 3;
+    }
+
+
+    .lic-logo {
+
+        width: 100px;
+    }
+
+
+    .agent-photo {
+
+        width: 105px;
+
+        height: 105px;
+    }
+
+
+    .header-center h1 {
+
+        font-size: 23px;
+    }
+
+
+    .header-center h2 {
+
+        font-size: 15px;
+    }
+
+
+    .header-center h3 {
+
+        font-size: 18px;
+    }
+
+
+    nav a {
+
+        display: inline-block;
+
+        margin: 5px 7px;
+    }
+
+
+    .plan-categories {
+
+        flex-wrap: wrap;
+    }
+
+
+    .plan-tile {
+
+        flex: 1 1 calc(50% - 10px);
+
+        min-width: calc(50% - 10px);
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+    .plan-tile {
+
+        flex: 1 1 100%;
+
+        min-width: 100%;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="main-header">
+
+
+    <!-- LEFT : LIC LOGO -->
+
+    <div class="header-left">
+
+        <img
+            src="LIC.jpg"
+            alt="LIC Logo"
+            class="lic-logo"
+        >
+
+    </div>
+
+
+    <!-- CENTER : MAIN CONTENT -->
+
+    <div class="header-center">
+
+        <h1>
+            LIC Insurance Plans
+        </h1>
+
+        <h2>
+            Your Trusted Insurance Partner
+        </h2>
+
+        <h3>
+            Ramesh Bestha
+        </h3>
+
+    </div>
+
+
+    <!-- RIGHT : AGENT PHOTO -->
+
+    <div class="header-right">
+
+        <img
+            src="ra.jpg"
+            alt="Ramesh Bestha"
+            class="agent-photo"
+        >
+
+    </div>
+
+
+</header>
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<nav>
+
+    <a href="index.html">
+        Home
+    </a>
+
+    <a href="about.html">
+        About
+    </a>
+
+    <a href="Insurance.html">
+        Insurance Plans
+    </a>
+
+    <a href="CRM.html">
+        📊 Insurance Connect
+    </a>
+
+    <a href="contact.html">
+        Contact
+    </a>
+
+</nav>
+
+
+<!-- =====================================================
+     LANGUAGE
+===================================================== -->
+
+<div class="language-bar">
+
+    <button onclick="changeLanguage('en')">
+        English
+    </button>
+
+    <button onclick="changeLanguage('te')">
+        తెలుగు
+    </button>
+
+    <button onclick="changeLanguage('hi')">
+        हिंदी
+    </button>
+
+</div>
+
+
+<!-- =====================================================
+     MAIN CONTENT
+===================================================== -->
+
+<main>
+
+
+    <div class="intro">
+
+        <h2>
+            Insurance Policies
+        </h2>
+
+        <p>
+            Select an insurance category below to view all available plans.
+        </p>
+
+    </div>
+
+
+    <!-- =================================================
+         FIVE MAIN TILES
+    ================================================= -->
+
+    <div class="plan-categories">
+
+
+        <!-- 1. ENDOWMENT -->
+
+        <div
+            class="plan-tile"
+            onclick="showPlans('endowment', this)"
+        >
+
+            <div class="tile-icon">
+                💰
+            </div>
+
+            <h3>
+                Endowment Plans
+            </h3>
+
+            <p>
+                11 Plans
+            </p>
+
+        </div>
+
+
+        <!-- 2. WHOLE LIFE -->
+
+        <div
+            class="plan-tile"
+            onclick="showPlans('wholelife', this)"
+        >
+
+            <div class="tile-icon">
+                🛡️
+            </div>
+
+            <h3>
+                Whole Life Plans
+            </h3>
+
+            <p>
+                3 Plans
+            </p>
+
+        </div>
+
+
+        <!-- 3. MONEY BACK -->
+
+        <div
+            class="plan-tile"
+            onclick="showPlans('moneyback', this)"
+        >
+
+            <div class="tile-icon">
+                💵
+            </div>
+
+            <h3>
+                Money Back Plans
+            </h3>
+
+            <p>
+                5 Plans
+            </p>
+
+        </div>
+
+
+        <!-- 4. TERM -->
+
+        <div
+            class="plan-tile"
+            onclick="showPlans('term', this)"
+        >
+
+            <div class="tile-icon">
+                🔐
+            </div>
+
+            <h3>
+                Term Assurance Plans
+            </h3>
+
+            <p>
+                8 Plans
+            </p>
+
+        </div>
+
+
+        <!-- 5. RIDERS -->
+
+        <div
+            class="plan-tile"
+            onclick="showPlans('riders', this)"
+        >
+
+            <div class="tile-icon">
+                ➕
+            </div>
+
+            <h3>
+                Riders
+            </h3>
+
+            <p>
+                7 Plans
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- =================================================
+         1. ENDOWMENT PLANS
+         TOTAL = 11
+    ================================================= -->
+
+    <section
+        id="endowment"
+        class="plan-list"
+    >
+
+        <div class="plan-title">
+            Endowment Plans
+        </div>
+
+
+        <div class="table-wrap">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Sr. No.</th>
+
+                        <th>Product Name</th>
+
+                        <th>Plan No.</th>
+
+                        <th>UIN No.</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td>1</td>
+
+                        <td>
+                            LIC's Single Premium Endowment Plan
+                        </td>
+
+                        <td>717</td>
+
+                        <td>512N283V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>2</td>
+
+                        <td>
+                            LIC's New Endowment Plan
+                        </td>
+
+                        <td>714</td>
+
+                        <td>512N277V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>3</td>
+
+                        <td>
+                            LIC's New Jeevan Anand
+                        </td>
+
+                        <td>715</td>
+
+                        <td>512N279V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>4</td>
+
+                        <td>
+                            LIC's Jeevan Lakshya
+                        </td>
+
+                        <td>733</td>
+
+                        <td>512N297V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>5</td>
+
+                        <td>
+                            LIC's Jeevan Labh Plan
+                        </td>
+
+                        <td>736</td>
+
+                        <td>512N304V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>6</td>
+
+                        <td>
+                            LIC's Amritbaal
+                        </td>
+
+                        <td>774</td>
+
+                        <td>512N365V02</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>7</td>
+
+                        <td>
+                            LIC's Bima Jyoti
+                        </td>
+
+                        <td>760</td>
+
+                        <td>512N339V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>8</td>
+
+                        <td>
+                            LIC's Nav Jeevan Shree
+                        </td>
+
+                        <td>912</td>
+
+                        <td>512N387V02</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>9</td>
+
+                        <td>
+                            LIC's Bima Lakshmi
+                        </td>
+
+                        <td>881</td>
+
+                        <td>512N389V01</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>10</td>
+
+                        <td>
+                            LIC's New Jeevan Sathi - Single Premium
+                        </td>
+
+                        <td>888</td>
+
+                        <td>512N393V01</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>11</td>
+
+                        <td>
+                            LIC's New Jeevan Sathi - Limited Premium
+                        </td>
+
+                        <td>889</td>
+
+                        <td>512N394V01</td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <button
+            class="close-btn"
+            onclick="closePlans()"
+        >
+            ✕ Close
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         2. WHOLE LIFE PLANS
+         TOTAL = 3
+    ================================================= -->
+
+    <section
+        id="wholelife"
+        class="plan-list"
+    >
+
+        <div class="plan-title">
+            Whole Life Plans
+        </div>
+
+
+        <div class="table-wrap">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Sr. No.</th>
+
+                        <th>Product Name</th>
+
+                        <th>Plan No.</th>
+
+                        <th>UIN No.</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td>1</td>
+
+                        <td>
+                            LIC's Jeevan Umang
+                        </td>
+
+                        <td>745</td>
+
+                        <td>512N312V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>2</td>
+
+                        <td>
+                            LIC's Jeevan Utsav
+                        </td>
+
+                        <td>771</td>
+
+                        <td>512N363V02</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>3</td>
+
+                        <td>
+                            LIC's Jeevan Utsav Single premium
+                        </td>
+
+                        <td>883</td>
+
+                        <td>512N392V01</td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <button
+            class="close-btn"
+            onclick="closePlans()"
+        >
+            ✕ Close
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         3. MONEY BACK PLANS
+         TOTAL = 5
+    ================================================= -->
+
+    <section
+        id="moneyback"
+        class="plan-list"
+    >
+
+        <div class="plan-title">
+            Money Back Plans
+        </div>
+
+
+        <div class="table-wrap">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Sr. No.</th>
+
+                        <th>Product Name</th>
+
+                        <th>Plan No.</th>
+
+                        <th>UIN No.</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td>1</td>
+
+                        <td>
+                            LIC's Bima Shree
+                        </td>
+
+                        <td>748</td>
+
+                        <td>512N316V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>2</td>
+
+                        <td>
+                            LIC's New Money Back Plan- 20 Years
+                        </td>
+
+                        <td>720</td>
+
+                        <td>512N280V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>3</td>
+
+                        <td>
+                            LIC's New Money Back Plan-25 years
+                        </td>
+
+                        <td>721</td>
+
+                        <td>512N278V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>4</td>
+
+                        <td>
+                            LIC's New Children's Money Back Plan
+                        </td>
+
+                        <td>732</td>
+
+                        <td>512N296V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>5</td>
+
+                        <td>
+                            LIC's Jeevan Tarun
+                        </td>
+
+                        <td>734</td>
+
+                        <td>512N299V03</td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <button
+            class="close-btn"
+            onclick="closePlans()"
+        >
+            ✕ Close
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         4. TERM ASSURANCE PLANS
+         TOTAL = 8
+    ================================================= -->
+
+    <section
+        id="term"
+        class="plan-list"
+    >
+
+        <div class="plan-title">
+            Term Assurance Plans
+        </div>
+
+
+        <div class="table-wrap">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Sr. No.</th>
+
+                        <th>Product Name</th>
+
+                        <th>Plan No.</th>
+
+                        <th>UIN No.</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td>1</td>
+
+                        <td>
+                            LIC's Digi Term
+                        </td>
+
+                        <td>876</td>
+
+                        <td>512N356V02</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>2</td>
+
+                        <td>
+                            LIC's Digi Credit Life
+                        </td>
+
+                        <td>878</td>
+
+                        <td>512N358V01</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>3</td>
+
+                        <td>
+                            LIC's Yuva Credit Life
+                        </td>
+
+                        <td>877</td>
+
+                        <td>512N357V01</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>4</td>
+
+                        <td>
+                            LIC's Yuva Term
+                        </td>
+
+                        <td>875</td>
+
+                        <td>512N355V02</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>5</td>
+
+                        <td>
+                            LIC's New Tech-Term
+                        </td>
+
+                        <td>954</td>
+
+                        <td>512N351V02</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>6</td>
+
+                        <td>
+                            LIC's New Jeevan Amar
+                        </td>
+
+                        <td>955</td>
+
+                        <td>512N350V02</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>7</td>
+
+                        <td>
+                            LIC's Saral Jeevan Bima
+                        </td>
+
+                        <td>859</td>
+
+                        <td>512N341V01</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>8</td>
+
+                        <td>
+                            LIC's Bima Kavach
+                        </td>
+
+                        <td>887</td>
+
+                        <td>512N360V01</td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <button
+            class="close-btn"
+            onclick="closePlans()"
+        >
+            ✕ Close
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         5. RIDERS
+         TOTAL = 7
+    ================================================= -->
+
+    <section
+        id="riders"
+        class="plan-list"
+    >
+
+        <div class="plan-title">
+            Riders
+        </div>
+
+
+        <div class="table-wrap">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Sr. No.</th>
+
+                        <th>Product Name</th>
+
+                        <th>Plan No.</th>
+
+                        <th>UIN No.</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td>1</td>
+
+                        <td>
+                            LIC's Accident Benefit Rider
+                        </td>
+
+                        <td>-</td>
+
+                        <td>512B203V03</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>2</td>
+
+                        <td>
+                            LIC's Premium Waiver Benefit Rider
+                        </td>
+
+                        <td>-</td>
+
+                        <td>512B204V04</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>3</td>
+
+                        <td>
+                            LIC's Accidental Death &amp; Disability Benefit Rider
+                        </td>
+
+                        <td>-</td>
+
+                        <td>512B209V02</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>4</td>
+
+                        <td>
+                            LIC's New Term Assurance Rider
+                        </td>
+
+                        <td>-</td>
+
+                        <td>512B210V02</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>5</td>
+
+                        <td>
+                            LIC's Linked Accidental Death Benefit Rider
+                        </td>
+
+                        <td>-</td>
+
+                        <td>512A211V02</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>6</td>
+
+                        <td>
+                            LIC’s Critical Illness Health Rider
+                        </td>
+
+                        <td>-</td>
+
+                        <td>512B227V01</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>7</td>
+
+                        <td>
+                            LIC's Female Critical Illness Benefit Rider
+                        </td>
+
+                        <td>-</td>
+
+                        <td>512B226V01</td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <button
+            class="close-btn"
+            onclick="closePlans()"
+        >
+            ✕ Close
+        </button>
+
+    </section>
+
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    © 2026 LIC Insurance | Ramesh Bestha
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+
+/* =====================================================
+   SHOW SELECTED PLAN CATEGORY
+===================================================== */
+
+function showPlans(category, tile) {
+
+
+    /*
+       Hide all plan sections
+    */
+
+    const sections =
+        document.querySelectorAll(".plan-list");
+
+
+    sections.forEach(function(section) {
+
+        section.classList.remove("active");
+
+    });
+
+
+    /*
+       Remove active from all tiles
+    */
+
+    const tiles =
+        document.querySelectorAll(".plan-tile");
+
+
+    tiles.forEach(function(item) {
+
+        item.classList.remove("active");
+
+    });
+
+
+    /*
+       Find selected category
+    */
+
+    const selected =
+        document.getElementById(category);
+
+
+    /*
+       Show selected category
+    */
+
+    if (selected) {
+
+        selected.classList.add("active");
+
+    }
+
+
+    /*
+       Highlight selected tile
+    */
+
+    if (tile) {
+
+        tile.classList.add("active");
+
+    }
+
+
+    /*
+       Scroll to selected table
+    */
+
+    if (selected) {
+
+        setTimeout(function() {
+
+            selected.scrollIntoView({
+
+                behavior: "smooth",
+
+                block: "start"
+
+            });
+
+        }, 100);
+
+    }
+
+}
+
+
+/* =====================================================
+   CLOSE PLAN CATEGORY
+===================================================== */
+
+function closePlans() {
+
+
+    /*
+       Hide all tables
+    */
+
+    const sections =
+        document.querySelectorAll(".plan-list");
+
+
+    sections.forEach(function(section) {
+
+        section.classList.remove("active");
+
+    });
+
+
+    /*
+       Remove active from tiles
+    */
+
+    const tiles =
+        document.querySelectorAll(".plan-tile");
+
+
+    tiles.forEach(function(tile) {
+
+        tile.classList.remove("active");
+
+    });
+
+
+    /*
+       Go back to category tiles
+    */
+
+    const categories =
+        document.querySelector(".plan-categories");
+
+
+    if (categories) {
+
+        categories.scrollIntoView({
+
+            behavior: "smooth",
+
+            block: "center"
+
+        });
+
+    }
+
+}
+
+
+/* =====================================================
+   LANGUAGE BUTTONS
+===================================================== */
+
+/* =====================================================
+   LANGUAGE SYSTEM - ENGLISH / TELUGU / HINDI
+===================================================== */
+
+const teluguTranslations = {
+    "LIC Insurance Plans":"LIC ఇన్సూరెన్స్ ప్లాన్స్",
+    "Your Trusted Insurance Partner":"మీ నమ్మకమైన బీమా భాగస్వామి",
+    "About":"మా గురించి",
+    "Insurance Plans":"బీమా ప్లాన్స్",
+    "Contact":"సంప్రదించండి",
+    "Home":"హోమ్",
+    "📊 Insurance Connect":"📊 ఇన్సూరెన్స్ కనెక్ట్",
+    "Insurance Policies":"బీమా పాలసీలు",
+    "Select an insurance category below to view all available plans.":"అందుబాటులో ఉన్న అన్ని ప్లాన్స్‌ను చూడటానికి క్రింది బీమా విభాగాన్ని ఎంచుకోండి.",
+    "Endowment Plans":"ఎండోమెంట్ ప్లాన్స్",
+    "Whole Life Plans":"హోల్ లైఫ్ ప్లాన్స్",
+    "Money Back Plans":"మనీ బ్యాక్ ప్లాన్స్",
+    "Term Assurance Plans":"టర్మ్ అష్యూరెన్స్ ప్లాన్స్",
+    "Riders":"రైడర్స్",
+    "11 Plans":"11 ప్లాన్స్",
+    "3 Plans":"3 ప్లాన్స్",
+    "5 Plans":"5 ప్లాన్స్",
+    "8 Plans":"8 ప్లాన్స్",
+    "7 Plans":"7 ప్లాన్స్",
+    "Sr. No.":"క్రమ సంఖ్య",
+    "Product Name":"ప్రొడక్ట్ పేరు",
+    "Plan No.":"ప్లాన్ నంబర్",
+    "UIN No.":"UIN నంబర్",
+    "✕ Close":"✕ మూసివేయండి",
+    "© 2026 LIC Insurance | Ramesh Bestha":"© 2026 LIC ఇన్సూరెన్స్ | రమేష్ బెస్థా",
+
+    "LIC's Single Premium Endowment Plan":"LIC సింగిల్ ప్రీమియం ఎండోమెంట్ ప్లాన్",
+    "LIC's New Endowment Plan":"LIC న్యూ ఎండోమెంట్ ప్లాన్",
+    "LIC's New Jeevan Anand":"LIC న్యూ జీవన్ ఆనంద్",
+    "LIC's Jeevan Lakshya":"LIC జీవన్ లక్ష్య",
+    "LIC's Jeevan Labh Plan":"LIC జీవన్ లాభ్ ప్లాన్",
+    "LIC's Amritbaal":"LIC అమృత్‌బాల్",
+    "LIC's Bima Jyoti":"LIC బీమా జ్యోతి",
+    "LIC's Nav Jeevan Shree":"LIC నవ జీవన్ శ్రీ",
+    "LIC's Bima Lakshmi":"LIC బీమా లక్ష్మీ",
+    "LIC's New Jeevan Sathi - Single Premium":"LIC న్యూ జీవన్ సాథీ - సింగిల్ ప్రీమియం",
+    "LIC's New Jeevan Sathi - Limited Premium":"LIC న్యూ జీవన్ సాథీ - లిమిటెడ్ ప్రీమియం",
+
+    "LIC's Jeevan Umang":"LIC జీవన్ ఉమంగ్",
+    "LIC's Jeevan Utsav":"LIC జీవన్ ఉత్సవ్",
+    "LIC's Jeevan Utsav Single premium":"LIC జీవన్ ఉత్సవ్ సింగిల్ ప్రీమియం",
+
+    "LIC's Bima Shree":"LIC బీమా శ్రీ",
+    "LIC's New Money Back Plan- 20 Years":"LIC న్యూ మనీ బ్యాక్ ప్లాన్ - 20 సంవత్సరాలు",
+    "LIC's New Money Back Plan-25 years":"LIC న్యూ మనీ బ్యాక్ ప్లాన్ - 25 సంవత్సరాలు",
+    "LIC's New Children's Money Back Plan":"LIC న్యూ చిల్డ్రన్స్ మనీ బ్యాక్ ప్లాన్",
+    "LIC's Jeevan Tarun":"LIC జీవన్ తరుణ్",
+
+    "LIC's Digi Term":"LIC డిజి టర్మ్",
+    "LIC's Digi Credit Life":"LIC డిజి క్రెడిట్ లైఫ్",
+    "LIC's Yuva Credit Life":"LIC యువ క్రెడిట్ లైఫ్",
+    "LIC's Yuva Term":"LIC యువ టర్మ్",
+    "LIC's New Tech-Term":"LIC న్యూ టెక్-టర్మ్",
+    "LIC's New Jeevan Amar":"LIC న్యూ జీవన్ అమర్",
+    "LIC's Saral Jeevan Bima":"LIC సరళ్ జీవన్ బీమా",
+    "LIC's Bima Kavach":"LIC బీమా కవచ్",
+
+    "LIC's Accident Benefit Rider":"LIC యాక్సిడెంట్ బెనిఫిట్ రైడర్",
+    "LIC's Premium Waiver Benefit Rider":"LIC ప్రీమియం వేవర్ బెనిఫిట్ రైడర్",
+    "LIC's Accidental Death & Disability Benefit Rider":"LIC యాక్సిడెంటల్ డెత్ & డిసెబిలిటీ బెనిఫిట్ రైడర్",
+    "LIC's New Term Assurance Rider":"LIC న్యూ టర్మ్ అష్యూరెన్స్ రైడర్",
+    "LIC's Linked Accidental Death Benefit Rider":"LIC లింక్డ్ యాక్సిడెంటల్ డెత్ బెనిఫిట్ రైడర్",
+    "LIC’s Critical Illness Health Rider":"LIC క్రిటికల్ ఇల్నెస్ హెల్త్ రైడర్",
+    "LIC's Female Critical Illness Benefit Rider":"LIC ఫిమేల్ క్రిటికల్ ఇల్నెస్ బెనిఫిట్ రైడర్"
+};
+
+const hindiTranslations = {
+    "LIC Insurance Plans":"LIC बीमा योजनाएं",
+    "Your Trusted Insurance Partner":"आपका भरोसेमंद बीमा भागीदार",
+    "About":"हमारे बारे में",
+    "Insurance Plans":"बीमा योजनाएं",
+    "Contact":"संपर्क करें",
+    "Home":"होम",
+    "📊 Insurance Connect":"📊 इंश्योरेंस कनेक्ट",
+    "Insurance Policies":"बीमा पॉलिसियां",
+    "Select an insurance category below to view all available plans.":"सभी उपलब्ध योजनाओं को देखने के लिए नीचे बीमा श्रेणी चुनें।",
+    "Endowment Plans":"एंडोमेंट योजनाएं",
+    "Whole Life Plans":"होल लाइफ योजनाएं",
+    "Money Back Plans":"मनी बैक योजनाएं",
+    "Term Assurance Plans":"टर्म एश्योरेंस योजनाएं",
+    "Riders":"राइडर्स",
+    "11 Plans":"11 योजनाएं",
+    "3 Plans":"3 योजनाएं",
+    "5 Plans":"5 योजनाएं",
+    "8 Plans":"8 योजनाएं",
+    "7 Plans":"7 योजनाएं",
+    "Sr. No.":"क्रमांक",
+    "Product Name":"उत्पाद का नाम",
+    "Plan No.":"प्लान नंबर",
+    "UIN No.":"UIN नंबर",
+    "✕ Close":"✕ बंद करें",
+    "© 2026 LIC Insurance | Ramesh Bestha":"© 2026 LIC बीमा | Ramesh Bestha"
+};
+
+const originalTextNodes = [];
+
+function saveOriginalText(){
+    if(originalTextNodes.length) return;
+
+    const walker = document.createTreeWalker(
+        document.body,
+        NodeFilter.SHOW_TEXT
+    );
+
+    let node;
+    while(node = walker.nextNode()){
+        if(node.parentElement &&
+           !node.parentElement.closest("script,style")){
+            originalTextNodes.push({
+                node:node,
+                text:node.nodeValue
+            });
+        }
+    }
+}
+
+function applyLanguage(language){
+    saveOriginalText();
+
+    if(language === "en"){
+        originalTextNodes.forEach(item => {
+            item.node.nodeValue = item.text;
+        });
+        document.documentElement.lang = "en";
+        localStorage.setItem("siteLanguage","en");
+        return;
+    }
+
+    const dictionary =
+        language === "te"
+        ? teluguTranslations
+        : hindiTranslations;
+
+    originalTextNodes.forEach(item => {
+        const original = item.text;
+        const clean = original.trim();
+
+        if(dictionary[clean]){
+            const start = original.search(/\S/);
+            const end = original.search(/\s*$/);
+            item.node.nodeValue =
+                (start > 0 ? original.substring(0,start) : "") +
+                dictionary[clean] +
+                (end > 0 && end < original.length ? original.substring(end) : "");
+        }
+    });
+
+    document.documentElement.lang = language;
+    localStorage.setItem("siteLanguage",language);
+}
+
+function changeLanguage(language) {
+    applyLanguage(language);
+}
+
+/* Restore the selected language when the page is opened again */
+document.addEventListener("DOMContentLoaded", function(){
+    const savedLanguage = localStorage.getItem("siteLanguage") || "en";
+    applyLanguage(savedLanguage);
+});
+
+</script>
+
+
+</body>
+</html>

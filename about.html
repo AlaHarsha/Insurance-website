@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Ramesh - LIC</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            padding-bottom: 60px; /* Add padding to prevent footer overlap */
+        }
+        header {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        header h1 {
+            margin-bottom: 10px;
+        }
+        /* Styles for the language dropdown */
+        .language-selector {
+            position: relative;
+            display: inline-block; /* Or block, depending on layout preference */
+            margin-top: 10px;
+        }
+
+        .language-dropdown-button {
+            background-color: #006652;
+            color: white;
+            padding: 8px 15px;
+            font-size: 14px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            min-width: 100px; /* Adjust as needed */
+            text-align: center;
+        }
+
+        .language-dropdown-button:hover {
+            background-color: #004c3f;
+        }
+
+        .language-options-content {
+            display: none; /* Hidden by default */
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 100px; /* Match button or adjust */
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 4px;
+            right: 0; /* Aligns dropdown to the right of the button, or use left: 0; */
+        }
+
+        .language-options-content a {
+            color: black;
+            padding: 10px 15px;
+            text-decoration: none;
+            display: block;
+            font-size: 14px;
+        }
+
+        .language-options-content a:hover {
+            background-color: #ddd;
+        }
+
+        /* Class to show the dropdown */
+        .show-dropdown {
+            display: block;
+        }
+
+        section {
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+        }
+        h2, h3 {
+            color: #003366;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        .telugu-content, .hindi-content {
+            display: none; /* Hide Telugu and Hindi content by default */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>About Ramesh</h1>
+        <div class="language-selector">
+            <button id="language-dropdown-button" class="language-dropdown-button" onclick="toggleDropdown()">
+                English <!-- Default or current language can be shown here -->
+            </button>
+            <div id="language-options" class="language-options-content">
+                <a href="#" onclick="selectLanguage('en', 'English')">English</a>
+                <a href="#" onclick="selectLanguage('te', 'తెలుగు')">తెలుగు</a>
+                <a href="#" onclick="selectLanguage('hi', 'हिंदी')">हिंदी</a>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div id="english-content">
+            <h2>Neelampalli Ramesh LIC in, Anantapur</h2>
+            <p>Financial services are essential for any business or individual seeking to manage their finances effectively. One of the key aspects of financial services is finding a reliable company that can provide the required services. Neelampalli Ramesh LIC in, Anantapur is a reputable financial service company that offers high-quality financial services to clients in Anantapur.</p>
+
+            <h3>Overview and Location</h3>
+            <p>Neelampalli Ramesh LIC in, Anantapur operates 24/7 and has built a solid reputation for excellence and customer satisfaction. The company is rated 4.1/5 based on 6 reviews from customers.</p>
+
+            <h3>Services Offered</h3>
+            <p>Neelampalli Ramesh LIC in, Anantapur offers a wide range of financial services to clients.</p>
+
+            <h3>Why Choose Neelampalli Ramesh LIC in, Anantapur?</h3>
+            <ul>
+                <li><strong>Experience:</strong> With several years of experience in the financial service industry, Neelampalli Ramesh LIC in, Anantapur has the expertise and knowledge required to provide high-quality services to clients.</li>
+                <li><strong>Reputation:</strong> The company has built a solid reputation for excellence and customer satisfaction, known for its commitment to high-quality services and its convenient location.</li>
+            </ul>
+            <p>In summary, Neelampalli Ramesh LIC in, Anantapur is a reputable financial service company offering top-notch financial services in Anantapur.</p>
+        </div>
+
+        <div id="telugu-content" class.telugu-content">
+            <h2>నీలంపల్లి రమేష్ LIC, అనంతపురం</h2>
+            <p>ఆర్థిక సేవలు అనేవి ఏదైనా వ్యాపారం లేదా వ్యక్తి తమ ఆర్థిక వ్యవహారాలను సమర్థవంతంగా నిర్వహించేందుకు అవసరం. ఆర్థిక సేవలు అందించే విశ్వసనీయ కంపెనీని కనుగొనడం ఆర్థిక సేవల ప్రధాన అంశాల్లో ఒకటి. నీలంపల్లి రమేష్ LIC, అనంతపురం అనేది మంచి పేరు గల ఆర్థిక సేవలు అందించే కంపెనీ.</p>
+
+            <h3>సారాంశం మరియు స్థానం</h3>
+            <p>నీలంపల్లి రమేష్ LIC, అనంతపురం 24/7 కార్యకలాపాలు నిర్వహించి, అత్యున్నత నాణ్యత మరియు కస్టమర్ సంతృప్తిని సాధించిన సంస్థగా గుర్తించబడింది. కంపెనీ 6 సమీక్షల ఆధారంగా 4.1/5 రేటింగ్ పొందింది.</p>
+
+            <h3>సేవలు అందించబడినవి</h3>
+            <p>నీలంపల్లి రమేష్ LIC, అనంతపురం కస్టమర్లకు విస్తృతమైన ఆర్థిక సేవలను అందిస్తుంది.</p>
+
+            <h3>నీలంపల్లి రమేష్ LIC, అనంతపురం ఎందుకు ఎంచుకోవాలి?</h3>
+            <ul>
+                <li><strong>అనుభవం:</strong> ఆర్థిక సేవల రంగంలో అనేక సంవత్సరాల అనుభవంతో, నీలంపల్లి రమేష్ LIC, అనంతపురం కస్టమర్లకు అత్యున్నత నాణ్యత సేవలు అందించేందుకు కావలసిన అనుభవం మరియు జ్ఞానం కలిగి ఉంది.</li>
+                <li><strong>పేరు:</strong> ఈ కంపెనీ అత్యుత్తమ సేవలు అందించి, కస్టమర్ సంతృప్తికి మేలైన పేరు తెచ్చుకుంది.</li>
+            </ul>
+            <p>సారాంశంగా, నీలంపల్లి రమేష్ LIC, అనంతపురం ఒక పేరు గల ఆర్థిక సేవలు అందించే కంపెనీ.</p>
+        </div>
+
+        <div id="hindi-content" class="hindi-content">
+            <h2>नीलमपल्ली रमेश एलआईसी, अनंतपुर</h2>
+            <p>वित्तीय सेवाएँ किसी भी व्यवसाय या व्यक्ति के लिए आवश्यक हैं जो अपने वित्त का प्रभावी ढंग से प्रबंधन करना चाहते हैं। वित्तीय सेवाओं के प्रमुख पहलुओं में से एक एक विश्वसनीय कंपनी ढूंढना है जो आवश्यक सेवाएँ प्रदान कर सके। नीलमपल्ली रमेश एलआईसी, अनंतपुर एक प्रतिष्ठित वित्तीय सेवा कंपनी है जो अनंतपुर में ग्राहकों को उच्च गुणवत्ता वाली वित्तीय सेवाएँ प्रदान करती है।</p>
+
+            <h3>अवलोकन और स्थान</h3>
+            <p>नीलमपल्ली रमेश एलआईसी, अनंतपुर 24/7 संचालित होता है और इसने उत्कृष्टता और ग्राहकों की संतुष्टि के लिए एक ठोस प्रतिष्ठा बनाई है। कंपनी को ग्राहकों की 6 समीक्षाओं के आधार पर 4.1/5 रेटिंग दी गई है।</p>
+
+            <h3>प्रस्तावित सेवाएं</h3>
+            <p>नीलमपल्ली रमेश एलआईसी, अनंतपुर ग्राहकों को वित्तीय सेवाओं की एक विस्तृत श्रृंखला प्रदान करता है।</p>
+
+            <h3>नीलमपल्ली रमेश एलआईसी, अनंतपुर क्यों चुनें?</h3>
+            <ul>
+                <li><strong>अनुभव:</strong> वित्तीय सेवा उद्योग में कई वर्षों के अनुभव के साथ, नीलमपल्ली रमेश एलआईसी, अनंतपुर के पास ग्राहकों को उच्च गुणवत्ता वाली सेवाएं प्रदान करने के लिए आवश्यक विशेषज्ञता और ज्ञान है।</li>
+                <li><strong>प्रतिष्ठा:</strong> कंपनी ने उत्कृष्टता और ग्राहकों की संतुष्टि के लिए एक ठोस प्रतिष्ठा बनाई है, जो उच्च गुणवत्ता वाली सेवाओं और अपने सुविधाजनक स्थान के प्रति अपनी प्रतिबद्धता के लिए जानी जाती है।</li>
+            </ul>
+            <p>संक्षेप में, नीलमपल्ली रमेश एलआईसी, अनंतपुर अनंतपुर में शीर्ष वित्तीय सेवाएँ प्रदान करने वाली एक प्रतिष्ठित वित्तीय सेवा कंपनी है।</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Neelampalli Ramesh LIC. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function showLanguageContent(langCode) {
+            // Hide all content sections
+            document.getElementById('english-content').style.display = 'none';
+            document.getElementById('telugu-content').style.display = 'none';
+            document.getElementById('hindi-content').style.display = 'none';
+
+            // Show the selected language content
+            if (langCode === 'en') {
+                document.getElementById('english-content').style.display = 'block';
+            } else if (langCode === 'te') {
+                document.getElementById('telugu-content').style.display = 'block';
+            } else if (langCode === 'hi') {
+                document.getElementById('hindi-content').style.display = 'block';
+            }
+        }
+
+        function updateDropdownButtonText(langName) {
+            document.getElementById('language-dropdown-button').innerText = langName;
+        }
+
+        function toggleDropdown() {
+            document.getElementById('language-options').classList.toggle('show-dropdown');
+        }
+
+        function selectLanguage(langCode, langName) {
+            showLanguageContent(langCode);
+            updateDropdownButtonText(langName);
+            // Hide dropdown after selection - but only if it's currently shown
+            var dropdown = document.getElementById('language-options');
+            if (dropdown.classList.contains('show-dropdown')) {
+                 dropdown.classList.remove('show-dropdown');
+            }
+            // Prevent default link behavior if using <a> tags for options
+            if (event && event.preventDefault) { // Check if event exists
+                 event.preventDefault();
+            }
+        }
+
+        // Close the dropdown if the user clicks outside of it
+        window.onclick = function(event) {
+          // Check if the click is outside the dropdown button AND outside the dropdown content itself
+          if (!event.target.closest('.language-selector')) {
+            var dropdowns = document.getElementsByClassName("language-options-content");
+            for (var i = 0; i < dropdowns.length; i++) {
+              var openDropdown = dropdowns[i];
+              if (openDropdown.classList.contains('show-dropdown')) {
+                openDropdown.classList.remove('show-dropdown');
+              }
+            }
+          }
+        }
+
+        // Ensure a default language is shown on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            showLanguageContent('en'); // Show English content
+            updateDropdownButtonText('English'); // Set button text to English
+        });
+    </script>
+</body>
+</html>

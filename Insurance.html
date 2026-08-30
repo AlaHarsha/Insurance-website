@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LIC Insurance Plans - Ramesh Bestha</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef7fb;
+    color: #222;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.main-header {
+    background: linear-gradient(135deg, #003366, #005b96);
+    color: white;
+
+    min-height: 190px;
+
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+
+    align-items: center;
+
+    padding: 20px 40px;
+
+    text-align: center;
+}
+
+
+/* LEFT LOGO */
+
+.header-left {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.lic-logo {
+    width: 145px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* CENTER */
+
+.header-center {
+    text-align: center;
+}
+
+.header-center h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.header-center h2 {
+    margin: 10px 0 5px;
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.header-center h3 {
+    margin: 0;
+    font-size: 22px;
+    color: #ffcc00;
+}
+
+
+/* RIGHT PHOTO */
+
+.header-right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.agent-photo {
+    width: 135px;
+    height: 135px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 4px solid white;
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+nav {
+    background: #002244;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+
+    margin: 0 13px;
+
+    font-size: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+
+/* =====================================================
+   LANGUAGE BAR
+===================================================== */
+
+.language-bar {
+    text-align: center;
+
+    padding: 12px;
+
+    background: white;
+
+    border-bottom: 1px solid #ddd;
+}
+
+.language-bar button {
+    background: #003366;
+
+    color: white;
+
+    border: none;
+
+    padding: 8px 18px;
+
+    margin: 4px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+.language-bar button:hover {
+    background: #ffcc00;
+    color: #003366;
+}
+
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+main {
+    max-width: 1150px;
+
+    margin: auto;
+
+    padding: 30px 15px 50px;
+}
+
+
+/* =====================================================
+   PAGE TITLE
+===================================================== */
+
+.page-title {
+    color: #003366;
+
+    font-size: 30px;
+
+    margin-bottom: 15px;
+}
+
+.introduction {
+    font-size: 17px;
+
+    line-height: 1.55;
+
+    margin-bottom: 30px;
+}
+
+
+/* =====================================================
+   CATEGORY TITLE
+===================================================== */
+
+.category-title {
+    color: #003366;
+
+    font-size: 24px;
+
+    margin-top: 35px;
+
+    margin-bottom: 15px;
+
+    border-left: 6px solid #ffcc00;
+
+    padding-left: 12px;
+}
+
+
+/* =====================================================
+   PLAN TABLE
+===================================================== */
+
+.table-container {
+    width: 100%;
+
+    overflow-x: auto;
+
+    background: white;
+
+    border: 1px solid #d4d4d4;
+}
+
+
+.plan-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 900px;
+}
+
+
+.plan-table th {
+    background: #eeeeee;
+
+    color: #111;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    text-align: left;
+
+    padding: 14px 10px;
+
+    border: 1px solid #d5d5d5;
+}
+
+
+.plan-table td {
+    padding: 12px 10px;
+
+    border: 1px solid #d5d5d5;
+
+    vertical-align: top;
+
+    font-size: 15px;
+
+    line-height: 1.4;
+}
+
+
+.plan-table tbody tr:hover {
+    background: #fff9df;
+}
+
+
+/* COLUMN WIDTHS */
+
+.plan-table th:nth-child(1),
+.plan-table td:nth-child(1) {
+    width: 23%;
+}
+
+
+.plan-table th:nth-child(2),
+.plan-table td:nth-child(2) {
+    width: 40%;
+}
+
+
+.plan-table th:nth-child(3),
+.plan-table td:nth-child(3) {
+    width: 12%;
+}
+
+
+.plan-table th:nth-child(4),
+.plan-table td:nth-child(4) {
+    width: 15%;
+}
+
+
+.plan-table th:nth-child(5),
+.plan-table td:nth-child(5) {
+    width: 10%;
+}
+
+
+/* CONTACT */
+
+.contact-link {
+    color: #0055a5;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+.contact-link:hover {
+    color: #cc0000;
+
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   DISCLAIMER
+===================================================== */
+
+.disclaimer {
+    margin-top: 35px;
+
+    padding: 18px;
+
+    background: #fff8dc;
+
+    border-left: 5px solid #ffcc00;
+
+    line-height: 1.5;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+    background: #003366;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 18px;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width: 700px) {
+
+    .main-header {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+        padding: 20px 10px;
+    }
+
+
+    .header-left {
+        justify-content: center;
+    }
+
+
+    .header-center {
+        order: 2;
+    }
+
+
+    .header-right {
+        justify-content: center;
+    }
+
+
+    .header-center h1 {
+        font-size: 25px;
+    }
+
+
+    .header-center h2 {
+        font-size: 16px;
+    }
+
+
+    .header-center h3 {
+        font-size: 19px;
+    }
+
+
+    .lic-logo {
+        width: 110px;
+    }
+
+
+    .agent-photo {
+        width: 110px;
+        height: 110px;
+    }
+
+
+    nav a {
+        display: inline-block;
+
+        margin: 5px 7px;
+    }
+
+
+    .page-title {
+        font-size: 25px;
+    }
+
+
+    .category-title {
+        font-size: 21px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="main-header">
+
+    <!-- LEFT : LIC LOGO -->
+
+    <div class="header-left">
+
+        <img
+            src="LIC.jpg"
+            alt="LIC Logo"
+            class="lic-logo"
+        >
+
+    </div>
+
+
+    <!-- CENTER -->
+
+    <div class="header-center">
+
+        <h1>
+            LIC Insurance Plans
+        </h1>
+
+        <h2>
+            Your Trusted Insurance Partner
+        </h2>
+
+        <h3>
+            Ramesh Bestha
+        </h3>
+
+    </div>
+
+
+    <!-- RIGHT : AGENT PHOTO -->
+
+    <div class="header-right">
+
+        <img
+            src="ra.jpg"
+            alt="Ramesh Bestha"
+            class="agent-photo"
+        >
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<nav>
+
+    <a href="index.html">
+        Home
+    </a>
+
+    <a href="about.html">
+        About
+    </a>
+
+    <a href="Insurance.html">
+        Insurance Plans
+    </a>
+
+    <a href="CRM.html">
+        📊 Insurance Connect
+    </a>
+
+    <a href="contact.html">
+        Contact
+    </a>
+
+</nav>
+
+
+<!-- =====================================================
+     LANGUAGE
+===================================================== -->
+
+<div class="language-bar">
+
+    <button onclick="changeLanguage('en')">
+        English
+    </button>
+
+    <button onclick="changeLanguage('te')">
+        తెలుగు
+    </button>
+
+    <button onclick="changeLanguage('hi')">
+        हिंदी
+    </button>
+
+</div>
+
+
+<!-- =====================================================
+     MAIN
+===================================================== -->
+
+<main>
+
+
+<h1 class="page-title">
+    Our Insurance Solutions
+</h1>
+
+
+<p class="introduction">
+
+    The following tables provide a general overview of
+    the LIC insurance plans available. For personalized
+    premium calculations and detailed information
+    tailored to your specific needs, please contact
+    <strong>Ramesh Bestha</strong> directly.
+    He will be happy to provide you with a free consultation.
+
+</p>
+
+
+<!-- =====================================================
+     ENDOWMENT PLANS
+===================================================== -->
+
+<h2 class="category-title">
+    1. Endowment Plans
+</h2>
+
+
+<div class="table-container">
+
+<table class="plan-table">
+
+<thead>
+
+<tr>
+
+<th>Plan Name</th>
+
+<th>Description</th>
+
+<th>Plan No.</th>
+
+<th>UIN No.</th>
+
+<th>Contact</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+
+<tr>
+<td>LIC's Single Premium Endowment Plan</td>
+<td>A one-time premium payment plan designed to combine financial protection with savings over the policy term.</td>
+<td>717</td>
+<td>512N283V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's New Endowment Plan</td>
+<td>A regular premium endowment plan designed to provide life protection together with savings for the future.</td>
+<td>714</td>
+<td>512N277V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's New Jeevan Anand</td>
+<td>A long-term insurance and savings plan designed to provide financial protection during the policy term and continued protection thereafter, subject to policy conditions.</td>
+<td>715</td>
+<td>512N279V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Jeevan Lakshya</td>
+<td>A savings-oriented insurance plan designed to support financial goals and provide protection during the policy term.</td>
+<td>733</td>
+<td>512N297V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Jeevan Labh Plan</td>
+<td>A limited-premium, non-linked endowment plan designed to combine savings with life protection.</td>
+<td>736</td>
+<td>512N304V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Amritbaal</td>
+<td>A savings-oriented plan designed with children's future financial needs in mind.</td>
+<td>774</td>
+<td>512N365V02</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Bima Jyoti</td>
+<td>A savings and protection-oriented life insurance plan designed for long-term financial planning.</td>
+<td>760</td>
+<td>512N339V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Nav Jeevan Shree</td>
+<td>A life insurance savings plan designed to support long-term financial protection and savings goals.</td>
+<td>912</td>
+<td>512N387V02</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Bima Lakshmi</td>
+<td>A life insurance savings solution intended to support financial security and long-term planning.</td>
+<td>881</td>
+<td>512N389V01</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's New Jeevan Sathi - Single Premium</td>
+<td>A single-premium life insurance solution designed for financial protection and long-term planning.</td>
+<td>888</td>
+<td>512N393V01</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's New Jeevan Sathi - Limited Premium</td>
+<td>A limited-premium life insurance solution designed to combine protection with long-term financial planning.</td>
+<td>889</td>
+<td>512N394V01</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+</tbody>
+
+</table>
+
+</div>
+
+
+<!-- =====================================================
+     WHOLE LIFE
+===================================================== -->
+
+<h2 class="category-title">
+    2. Whole Life Plans
+</h2>
+
+
+<div class="table-container">
+
+<table class="plan-table">
+
+<thead>
+
+<tr>
+
+<th>Plan Name</th>
+
+<th>Description</th>
+
+<th>Plan No.</th>
+
+<th>UIN No.</th>
+
+<th>Contact</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+
+<tr>
+<td>LIC's Jeevan Umang</td>
+<td>A whole-life insurance plan designed to provide long-term protection together with savings and policy benefits, subject to policy conditions.</td>
+<td>745</td>
+<td>512N312V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Jeevan Utsav</td>
+<td>A long-term savings and protection plan designed to support financial security and future income needs.</td>
+<td>771</td>
+<td>512N363V02</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Jeevan Utsav Single Premium</td>
+<td>A single-premium version designed for long-term life insurance protection and financial planning.</td>
+<td>883</td>
+<td>512N392V01</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+</tbody>
+
+</table>
+
+</div>
+
+
+<!-- =====================================================
+     MONEY BACK
+===================================================== -->
+
+<h2 class="category-title">
+    3. Money Back Plans
+</h2>
+
+
+<div class="table-container">
+
+<table class="plan-table">
+
+<thead>
+
+<tr>
+
+<th>Plan Name</th>
+
+<th>Description</th>
+
+<th>Plan No.</th>
+
+<th>UIN No.</th>
+
+<th>Contact</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+
+<tr>
+<td>LIC's Bima Shree</td>
+<td>A money-back oriented insurance plan designed to provide life protection together with benefits at specified stages, subject to policy conditions.</td>
+<td>748</td>
+<td>512N316V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's New Money Back Plan- 20 Years</td>
+<td>A 20-year money-back plan designed to combine life protection with periodic policy benefits.</td>
+<td>720</td>
+<td>512N280V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's New Money Back Plan-25 years</td>
+<td>A 25-year money-back plan designed to combine life protection with periodic policy benefits.</td>
+<td>721</td>
+<td>512N278V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's New Children's Money Back Plan</td>
+<td>A money-back oriented plan designed to support financial planning for a child's future needs.</td>
+<td>732</td>
+<td>512N296V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Jeevan Tarun</td>
+<td>A child-focused savings and insurance plan designed to support future financial needs during important stages of a child's life.</td>
+<td>734</td>
+<td>512N299V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+</tbody>
+
+</table>
+
+</div>
+
+
+<!-- =====================================================
+     TERM ASSURANCE
+===================================================== -->
+
+<h2 class="category-title">
+    4. Term Assurance Plans
+</h2>
+
+
+<div class="table-container">
+
+<table class="plan-table">
+
+<thead>
+
+<tr>
+
+<th>Plan Name</th>
+
+<th>Description</th>
+
+<th>Plan No.</th>
+
+<th>UIN No.</th>
+
+<th>Contact</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+
+<tr>
+<td>LIC's Digi Term</td>
+<td>A term assurance plan focused primarily on providing life cover for a specified policy term.</td>
+<td>876</td>
+<td>512N356V02</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Digi Credit Life</td>
+<td>A term assurance solution designed around credit-related life protection needs.</td>
+<td>878</td>
+<td>512N358V01</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Yuva Credit Life</td>
+<td>A term insurance solution designed to address credit-linked protection needs for eligible customers.</td>
+<td>877</td>
+<td>512N357V01</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Yuva Term</td>
+<td>A term assurance plan designed to provide life protection for a selected policy period.</td>
+<td>875</td>
+<td>512N355V02</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's New Tech-Term</td>
+<td>A term assurance plan designed to provide financial protection through life cover for the selected policy term.</td>
+<td>954</td>
+<td>512N351V02</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's New Jeevan Amar</td>
+<td>A term assurance plan designed to provide financial protection to the family in case of the policyholder's death during the policy term.</td>
+<td>955</td>
+<td>512N350V02</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Saral Jeevan Bima</td>
+<td>A straightforward term insurance solution designed to provide life protection during the policy term.</td>
+<td>859</td>
+<td>512N341V01</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Bima Kavach</td>
+<td>A term assurance solution designed to provide financial protection through life cover during the policy term.</td>
+<td>887</td>
+<td>512N360V01</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+</tbody>
+
+</table>
+
+</div>
+
+
+<!-- =====================================================
+     RIDERS
+===================================================== -->
+
+<h2 class="category-title">
+    5. Riders
+</h2>
+
+
+<div class="table-container">
+
+<table class="plan-table">
+
+<thead>
+
+<tr>
+
+<th>Plan Name</th>
+
+<th>Description</th>
+
+<th>Plan No.</th>
+
+<th>UIN No.</th>
+
+<th>Contact</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+
+<tr>
+<td>LIC's Accident Benefit Rider</td>
+<td>An optional rider providing additional accident-related protection when attached to an eligible base policy, subject to its terms and conditions.</td>
+<td>-</td>
+<td>512B203V03</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Premium Waiver Benefit Rider</td>
+<td>An optional rider designed to provide premium-related protection in specified circumstances covered by the rider.</td>
+<td>-</td>
+<td>512B204V04</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Accidental Death &amp; Disability Benefit Rider</td>
+<td>An optional rider providing additional protection against specified accidental death or disability events.</td>
+<td>-</td>
+<td>512B209V02</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's New Term Assurance Rider</td>
+<td>An optional term assurance rider that can provide additional life cover when attached to an eligible base policy.</td>
+<td>-</td>
+<td>512B210V02</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Linked Accidental Death Benefit Rider</td>
+<td>An optional rider designed to provide additional accidental death protection in connection with eligible policies.</td>
+<td>-</td>
+<td>512A211V02</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC’s Critical Illness Health Rider</td>
+<td>An optional health-related rider providing additional protection for specified critical illness conditions, subject to the rider terms.</td>
+<td>-</td>
+<td>512B227V01</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+<tr>
+<td>LIC's Female Critical Illness Benefit Rider</td>
+<td>An optional rider providing additional protection for specified female critical illness conditions, subject to its terms and conditions.</td>
+<td>-</td>
+<td>512B226V01</td>
+<td><a class="contact-link" href="contact.html">Contact Ramesh</a></td>
+</tr>
+
+
+</tbody>
+
+</table>
+
+</div>
+
+
+<!-- =====================================================
+     DISCLAIMER
+===================================================== -->
+
+<div class="disclaimer">
+
+<strong>Important:</strong>
+
+The descriptions above are provided for general
+information only. Policy benefits, eligibility,
+premiums, exclusions, conditions and other terms
+depend on the respective LIC policy documents.
+
+For exact benefits, premium calculation and
+personalized advice, please contact Ramesh Bestha.
+
+</div>
+
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+© 2026 LIC Insurance Plans | Ramesh Bestha
+
+</footer>
+
+
+<script>
+
+function changeLanguage(language) {
+
+    if (language === "en") {
+
+        alert("English selected");
+
+    }
+
+    else if (language === "te") {
+
+        alert("తెలుగు భాష త్వరలో అందుబాటులో ఉంటుంది");
+
+    }
+
+    else if (language === "hi") {
+
+        alert("हिंदी भाषा जल्द उपलब्ध होगी");
+
+    }
+
+}
+
+</script>
+
+
+
+<script>
+/* =====================================================
+   INSURANCE PAGE LANGUAGE
+   English / తెలుగు / हिन्दी
+   Plan No. and UIN No. are never translated.
+===================================================== */
+
+const INSURANCE_TE = {
+  "LIC Insurance Plans":"LIC ఇన్సూరెన్స్ ప్లాన్స్",
+  "Your Trusted Insurance Partner":"మీ నమ్మకమైన బీమా భాగస్వామి",
+  "Home":"హోమ్",
+  "About":"మా గురించి",
+  "Insurance Plans":"బీమా ప్లాన్స్",
+  "📊 Insurance Connect":"📊 ఇన్సూరెన్స్ కనెక్ట్",
+  "Contact":"సంప్రదించండి",
+  "Our Insurance Solutions":"మా బీమా పరిష్కారాలు",
+  "The following tables provide a general overview of the LIC insurance plans available. For personalized premium calculations and detailed information tailored to your specific needs, please contact Ramesh Bestha directly. He will be happy to provide you with a free consultation.":"అందుబాటులో ఉన్న LIC బీమా ప్లాన్‌ల సాధారణ వివరాలను క్రింది పట్టికలు అందిస్తున్నాయి. మీ అవసరాలకు అనుగుణంగా ప్రీమియం లెక్కలు మరియు పూర్తి సమాచారం కోసం దయచేసి రమేష్ బెస్థాను నేరుగా సంప్రదించండి. ఆయన మీకు ఉచిత సలహా అందించడానికి సంతోషిస్తారు.",
+  "Plan Name":"ప్లాన్ పేరు",
+  "Description":"వివరణ",
+  "Plan No.":"ప్లాన్ నంబర్",
+  "UIN No.":"UIN నంబర్",
+  "Contact":"సంప్రదించండి",
+  "Contact Ramesh":"రమేష్‌ను సంప్రదించండి",
+  "Endowment Plans":"ఎండోమెంట్ ప్లాన్స్",
+  "Whole Life Plans":"హోల్ లైఫ్ ప్లాన్స్",
+  "Money Back Plans":"మనీ బ్యాక్ ప్లాన్స్",
+  "Term Assurance Plans":"టర్మ్ అష్యూరెన్స్ ప్లాన్స్",
+  "Riders":"రైడర్స్",
+  "1. Endowment Plans":"1. ఎండోమెంట్ ప్లాన్స్",
+  "2. Whole Life Plans":"2. హోల్ లైఫ్ ప్లాన్స్",
+  "3. Money Back Plans":"3. మనీ బ్యాక్ ప్లాన్స్",
+  "4. Term Assurance Plans":"4. టర్మ్ అష్యూరెన్స్ ప్లాన్స్",
+  "5. Riders":"5. రైడర్స్"
+};
+
+const INSURANCE_HI = {
+  "LIC Insurance Plans":"LIC बीमा योजनाएं",
+  "Your Trusted Insurance Partner":"आपका भरोसेमंद बीमा भागीदार",
+  "Home":"होम",
+  "About":"हमारे बारे में",
+  "Insurance Plans":"बीमा योजनाएं",
+  "📊 Insurance Connect":"📊 इंश्योरेंस कनेक्ट",
+  "Contact":"संपर्क करें",
+  "Our Insurance Solutions":"हमारे बीमा समाधान",
+  "The following tables provide a general overview of the LIC insurance plans available. For personalized premium calculations and detailed information tailored to your specific needs, please contact Ramesh Bestha directly. He will be happy to provide you with a free consultation.":"नीचे दी गई तालिकाएं उपलब्ध LIC बीमा योजनाओं का सामान्य विवरण देती हैं। आपकी आवश्यकताओं के अनुसार प्रीमियम गणना और विस्तृत जानकारी के लिए कृपया Ramesh Bestha से सीधे संपर्क करें। वे आपको निःशुल्क परामर्श देने में खुशी महसूस करेंगे।",
+  "Plan Name":"प्लान का नाम",
+  "Description":"विवरण",
+  "Plan No.":"प्लान नंबर",
+  "UIN No.":"UIN नंबर",
+  "Contact":"संपर्क करें",
+  "Contact Ramesh":"Ramesh से संपर्क करें",
+  "Endowment Plans":"एंडोमेंट योजनाएं",
+  "Whole Life Plans":"होल लाइफ योजनाएं",
+  "Money Back Plans":"मनी बैक योजनाएं",
+  "Term Assurance Plans":"टर्म एश्योरेंस योजनाएं",
+  "Riders":"राइडर्स",
+  "1. Endowment Plans":"1. एंडोमेंट योजनाएं",
+  "2. Whole Life Plans":"2. होल लाइफ योजनाएं",
+  "3. Money Back Plans":"3. मनी बैक योजनाएं",
+  "4. Term Assurance Plans":"4. टर्म एश्योरेंस योजनाएं",
+  "5. Riders":"5. राइडर्स"
+};
+
+/* Exact plan-name translations */
+Object.assign(INSURANCE_TE,{
+ "LIC's Single Premium Endowment Plan":"LIC సింగిల్ ప్రీమియం ఎండోమెంట్ ప్లాన్",
+ "LIC's New Endowment Plan":"LIC న్యూ ఎండోమెంట్ ప్లాన్",
+ "LIC's New Jeevan Anand":"LIC న్యూ జీవన్ ఆనంద్",
+ "LIC's Jeevan Lakshya":"LIC జీవన్ లక్ష్య",
+ "LIC's Jeevan Labh Plan":"LIC జీవన్ లాభ్ ప్లాన్",
+ "LIC's Amritbaal":"LIC అమృత్‌బాల్",
+ "LIC's Bima Jyoti":"LIC బీమా జ్యోతి",
+ "LIC's Nav Jeevan Shree":"LIC నవ జీవన్ శ్రీ",
+ "LIC's Bima Lakshmi":"LIC బీమా లక్ష్మీ",
+ "LIC's New Jeevan Sathi - Single Premium":"LIC న్యూ జీవన్ సాథీ - సింగిల్ ప్రీమియం",
+ "LIC's New Jeevan Sathi - Limited Premium":"LIC న్యూ జీవన్ సాథీ - లిమిటెడ్ ప్రీమియం",
+ "LIC's Jeevan Umang":"LIC జీవన్ ఉమంగ్",
+ "LIC's Jeevan Utsav":"LIC జీవన్ ఉత్సవ్",
+ "LIC's Jeevan Utsav Single premium":"LIC జీవన్ ఉత్సవ్ సింగిల్ ప్రీమియం",
+ "LIC's Bima Shree":"LIC బీమా శ్రీ",
+ "LIC's New Money Back Plan- 20 Years":"LIC న్యూ మనీ బ్యాక్ ప్లాన్ - 20 సంవత్సరాలు",
+ "LIC's New Money Back Plan-25 years":"LIC న్యూ మనీ బ్యాక్ ప్లాన్ - 25 సంవత్సరాలు",
+ "LIC's New Children's Money Back Plan":"LIC న్యూ చిల్డ్రన్స్ మనీ బ్యాక్ ప్లాన్",
+ "LIC's Jeevan Tarun":"LIC జీవన్ తరుణ్",
+ "LIC's Digi Term":"LIC డిజి టర్మ్",
+ "LIC's Digi Credit Life":"LIC డిజి క్రెడిట్ లైఫ్",
+ "LIC's Yuva Credit Life":"LIC యువ క్రెడిట్ లైఫ్",
+ "LIC's Yuva Term":"LIC యువ టర్మ్",
+ "LIC's New Tech-Term":"LIC న్యూ టెక్-టర్మ్",
+ "LIC's New Jeevan Amar":"LIC న్యూ జీవన్ అమర్",
+ "LIC's Saral Jeevan Bima":"LIC సరళ్ జీవన్ బీమా",
+ "LIC's Bima Kavach":"LIC బీమా కవచ్",
+ "LIC's Accident Benefit Rider":"LIC యాక్సిడెంట్ బెనిఫిట్ రైడర్",
+ "LIC's Premium Waiver Benefit Rider":"LIC ప్రీమియం వేవర్ బెనిఫిట్ రైడర్",
+ "LIC's Accidental Death & Disability Benefit Rider":"LIC యాక్సిడెంటల్ డెత్ & డిసెబిలిటీ బెనిఫిట్ రైడర్",
+ "LIC's New Term Assurance Rider":"LIC న్యూ టర్మ్ అష్యూరెన్స్ రైడర్",
+ "LIC's Linked Accidental Death Benefit Rider":"LIC లింక్డ్ యాక్సిడెంటల్ డెత్ బెనిఫిట్ రైడర్",
+ "LIC’s Critical Illness Health Rider":"LIC క్రిటికల్ ఇల్నెస్ హెల్త్ రైడర్",
+ "LIC's Female Critical Illness Benefit Rider":"LIC ఫిమేల్ క్రిటికల్ ఇల్నెస్ బెనిఫిట్ రైడర్"
+});
+
+Object.assign(INSURANCE_HI,{
+ "LIC's Single Premium Endowment Plan":"LIC सिंगल प्रीमियम एंडोमेंट प्लान",
+ "LIC's New Endowment Plan":"LIC न्यू एंडोमेंट प्लान",
+ "LIC's New Jeevan Anand":"LIC न्यू जीवन आनंद",
+ "LIC's Jeevan Lakshya":"LIC जीवन लक्ष्य",
+ "LIC's Jeevan Labh Plan":"LIC जीवन लाभ प्लान",
+ "LIC's Amritbaal":"LIC अमृतबाल",
+ "LIC's Bima Jyoti":"LIC बीमा ज्योति",
+ "LIC's Nav Jeevan Shree":"LIC नव जीवन श्री",
+ "LIC's Bima Lakshmi":"LIC बीमा लक्ष्मी",
+ "LIC's New Jeevan Sathi - Single Premium":"LIC न्यू जीवन साथी - सिंगल प्रीमियम",
+ "LIC's New Jeevan Sathi - Limited Premium":"LIC न्यू जीवन साथी - लिमिटेड प्रीमियम",
+ "LIC's Jeevan Umang":"LIC जीवन उमंग",
+ "LIC's Jeevan Utsav":"LIC जीवन उत्सव",
+ "LIC's Jeevan Utsav Single premium":"LIC जीवन उत्सव सिंगल प्रीमियम",
+ "LIC's Bima Shree":"LIC बीमा श्री",
+ "LIC's New Money Back Plan- 20 Years":"LIC न्यू मनी बैक प्लान - 20 वर्ष",
+ "LIC's New Money Back Plan-25 years":"LIC न्यू मनी बैक प्लान - 25 वर्ष",
+ "LIC's New Children's Money Back Plan":"LIC न्यू चिल्ड्रन्स मनी बैक प्लान",
+ "LIC's Jeevan Tarun":"LIC जीवन तरुण",
+ "LIC's Digi Term":"LIC डिजी टर्म",
+ "LIC's Digi Credit Life":"LIC डिजी क्रेडिट लाइफ",
+ "LIC's Yuva Credit Life":"LIC युवा क्रेडिट लाइफ",
+ "LIC's Yuva Term":"LIC युवा टर्म",
+ "LIC's New Tech-Term":"LIC न्यू टेक-टर्म",
+ "LIC's New Jeevan Amar":"LIC न्यू जीवन अमर",
+ "LIC's Saral Jeevan Bima":"LIC सरल जीवन बीमा",
+ "LIC's Bima Kavach":"LIC बीमा कवच",
+ "LIC's Accident Benefit Rider":"LIC एक्सीडेंट बेनिफिट राइडर",
+ "LIC's Premium Waiver Benefit Rider":"LIC प्रीमियम वेवर बेनिफिट राइडर",
+ "LIC's Accidental Death & Disability Benefit Rider":"LIC एक्सीडेंटल डेथ एंड डिसेबिलिटी बेनिफिट राइडर",
+ "LIC's New Term Assurance Rider":"LIC न्यू टर्म एश्योरेंस राइडर",
+ "LIC's Linked Accidental Death Benefit Rider":"LIC लिंक्ड एक्सीडेंटल डेथ बेनिफिट राइडर",
+ "LIC’s Critical Illness Health Rider":"LIC क्रिटिकल इलनेस हेल्थ राइडर",
+ "LIC's Female Critical Illness Benefit Rider":"LIC फीमेल क्रिटिकल इलनेस बेनिफिट राइडर"
+});
+
+/* Description translation: generated from the existing English descriptions,
+   so no plan rows, numbers, or UINs are altered. */
+const descTE = {
+ "A one-time premium payment plan designed to combine financial protection with savings over the policy term.":"పాలసీ కాలంలో ఆర్థిక రక్షణను పొదుపుతో కలిపి అందించేందుకు రూపొందించిన ఒకేసారి ప్రీమియం చెల్లించే ప్లాన్.",
+ "A regular premium endowment plan designed to provide life protection together with savings for the future.":"భవిష్యత్తు కోసం పొదుపుతో పాటు జీవిత రక్షణను అందించేందుకు రూపొందించిన రెగ్యులర్ ప్రీమియం ఎండోమెంట్ ప్లాన్.",
+ "A long-term insurance and savings plan designed to provide financial protection during the policy term and continued protection thereafter, subject to policy conditions.":"పాలసీ కాలంలో ఆర్థిక రక్షణను మరియు అనంతరం కూడా పాలసీ నిబంధనలకు లోబడి రక్షణను అందించే దీర్ఘకాలిక బీమా మరియు పొదుపు ప్లాన్.",
+ "A savings-oriented insurance plan designed to support financial goals and provide protection during the policy term.":"ఆర్థిక లక్ష్యాలకు తోడ్పడుతూ పాలసీ కాలంలో రక్షణను అందించేందుకు రూపొందించిన పొదుపు ఆధారిత బీమా ప్లాన్.",
+ "A limited-premium, non-linked endowment plan designed to combine savings with life protection.":"పొదుపును జీవిత రక్షణతో కలిపి అందించేందుకు రూపొందించిన లిమిటెడ్ ప్రీమియం, నాన్-లింక్డ్ ఎండోమెంట్ ప్లాన్.",
+ "A savings-oriented plan designed with children's future financial needs in mind.":"పిల్లల భవిష్యత్తు ఆర్థిక అవసరాలను దృష్టిలో ఉంచుకుని రూపొందించిన పొదుపు ఆధారిత ప్లాన్.",
+ "A savings and protection-oriented life insurance plan designed for long-term financial planning.":"దీర్ఘకాలిక ఆర్థిక ప్రణాళిక కోసం రూపొందించిన పొదుపు మరియు రక్షణ ఆధారిత జీవిత బీమా ప్లాన్.",
+ "A life insurance savings plan designed to support long-term financial protection and savings goals.":"దీర్ఘకాలిక ఆర్థిక రక్షణ మరియు పొదుపు లక్ష్యాలకు తోడ్పడేందుకు రూపొందించిన జీవిత బీమా పొదుపు ప్లాన్.",
+ "A life insurance savings solution intended to support financial security and long-term planning.":"ఆర్థిక భద్రత మరియు దీర్ఘకాలిక ప్రణాళికకు తోడ్పడేలా రూపొందించిన జీవిత బీమా పొదుపు పరిష్కారం."
+};
+
+const originalText = new WeakMap();
+
+function insuranceSaveText(){
+ document.querySelectorAll("body *").forEach(el=>{
+   if(el.classList.contains("language-bar")) return;
+   if(!originalText.has(el)) originalText.set(el, el.textContent);
+ });
+}
+
+function insuranceTranslateNode(el, dict, descriptions){
+ const original = originalText.get(el);
+ if(original === undefined) return;
+ const clean = original.trim();
+ if(dict[clean]){
+   el.textContent = original.replace(clean, dict[clean]);
+ }else if(descriptions && descriptions[clean]){
+   el.textContent = original.replace(clean, descriptions[clean]);
+ }
+}
+
+function changeLanguage(language){
+ insuranceSaveText();
+
+ if(language === "en"){
+   originalText.forEach((value,el)=>{ el.textContent=value; });
+ }else{
+   const dict = language === "te" ? INSURANCE_TE : INSURANCE_HI;
+   const descriptions = language === "te" ? descTE : {};
+
+   originalText.forEach((value,el)=>{
+     insuranceTranslateNode(el,dict,descriptions);
+   });
+ }
+
+ document.documentElement.lang = language;
+ localStorage.setItem("insuranceLanguage",language);
+}
+
+document.addEventListener("DOMContentLoaded",()=>{
+ insuranceSaveText();
+ const saved=localStorage.getItem("insuranceLanguage") || "en";
+ changeLanguage(saved);
+});
+</script>
+
+</body>
+</html>
